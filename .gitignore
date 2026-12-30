@@ -1,0 +1,10 @@
+.DS_Store
+
+# 공개 레포이므로 강의 자료는 올리지 않는다
+*.pdf
+*.pptx
+*.zip
+
+# 빌드 결과
+*.class
+__pycache__/
