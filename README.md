@@ -27,5 +27,9 @@ sql/<주차-주제>/<사이트>_<문제이름>.sql
 
 | 날짜 | 문제 | 유형 | 풀이 | 다시 풀기 |
 |---|---|---|---|---|
+| 2026-12-30 | [각도기](https://school.programmers.co.kr/learn/courses/30/lessons/120829) | 구현(조건 분기) | [Python](algorithm/01-구현과-복잡도/programmers_각도기.py) | |
+| 2026-12-30 | [원소 제거](https://leetcode.com/problems/remove-element/) | 구현(배열 갱신) | [Python](algorithm/01-구현과-복잡도/leetcode_remove-element.py) | |
+| 2026-12-30 | [이웃한 칸](https://school.programmers.co.kr/learn/courses/30/lessons/250125) | 구현(격자) | [Python](algorithm/01-구현과-복잡도/programmers_이웃한-칸.py) | |
+| 2026-12-30 | [n^2 배열 자르기](https://school.programmers.co.kr/learn/courses/30/lessons/87390) | 구현(규칙 찾기) | [Python](algorithm/01-구현과-복잡도/programmers_n^2-배열-자르기.py) | |
 
 - **다시 풀기**: 풀이를 봤거나 혼자 못 푼 문제에 `O` 표시
