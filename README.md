@@ -31,5 +31,6 @@ sql/<주차-주제>/<사이트>_<문제이름>.sql
 | 2026-12-30 | [원소 제거](https://leetcode.com/problems/remove-element/) | 구현(배열 갱신) | [Python](algorithm/01-구현과-복잡도/leetcode_remove-element.py) | |
 | 2026-12-30 | [이웃한 칸](https://school.programmers.co.kr/learn/courses/30/lessons/250125) | 구현(격자) | [Python](algorithm/01-구현과-복잡도/programmers_이웃한-칸.py) | |
 | 2026-12-30 | [n^2 배열 자르기](https://school.programmers.co.kr/learn/courses/30/lessons/87390) | 구현(규칙 찾기) | [Python](algorithm/01-구현과-복잡도/programmers_n^2-배열-자르기.py) | |
+| 2026-12-30 | [원점으로 돌아오기](https://leetcode.com/problems/robot-return-to-origin/) | 구현(좌표 변화) | [Python](algorithm/01-구현과-복잡도/leetcode_robot-return-to-origin.py) | |
 
 - **다시 풀기**: 풀이를 봤거나 혼자 못 푼 문제에 `O` 표시
