@@ -33,5 +33,6 @@ sql/<주차-주제>/<사이트>_<문제이름>.sql
 | 2026-12-30 | [n^2 배열 자르기](https://school.programmers.co.kr/learn/courses/30/lessons/87390) | 구현(규칙 찾기) | [Python](algorithm/01-구현과-복잡도/programmers_n^2-배열-자르기.py) | |
 | 2026-12-30 | [원점으로 돌아오기](https://leetcode.com/problems/robot-return-to-origin/) | 구현(좌표 변화) | [Python](algorithm/01-구현과-복잡도/leetcode_robot-return-to-origin.py) | |
 | 2026-12-30 | [기둥과 보 설치](https://school.programmers.co.kr/learn/courses/30/lessons/60061) | 구현(시뮬레이션) | [Python](algorithm/01-구현과-복잡도/programmers_기둥과-보-설치.py) | O |
+| 2026-12-31 | [Two Sum](https://leetcode.com/problems/two-sum/) | 완전탐색 | [Python](algorithm/02-구현과-완전탐색/leetcode_two-sum.py) | |
 
 - **다시 풀기**: 풀이를 봤거나 혼자 못 푼 문제에 `O` 표시
